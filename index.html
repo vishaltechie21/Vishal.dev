@@ -1,284 +1,940 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vishal Kumar - Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
 
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Vishal Kumar - Full Stack Developer Portfolio</title>
+  <meta name="description" content="Vishal Kumar - Full Stack Developer specializing in React.js, Node.js, Java, and DSA. Passionate about creating elegant solutions through creative design and innovative development.">
+  <meta name="keywords" content="Vishal Kumar, Full Stack Developer, React.js, Node.js, Java, DSA, Web Developer, Portfolio">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Questrial:wght@400&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
 </head>
-<body>
-   <!-- Navigation Bar -->
-<nav class="navbar">
-    <ul class="nav-links">
-        <li class="nav-item active">
-            <a href="#hero" class="nav-link">
-                <i class="fas fa-home"></i>
-                <span>Home</span>
-            </a>
-        </li>
-        <li class="nav-item">
-            <a href="#about" class="nav-link">
-                <i class="fas fa-user"></i>
-                <span>About</span>
-            </a>
-        </li>
-        <li class="nav-item">
-            <a href="#projects" class="nav-link">
-                <i class="fas fa-folder-open"></i>
-                <span>Projects</span>
-            </a>
-        </li>
-        <li class="nav-item">
-            <a href="#skills" class="nav-link">
-                <i class="fas fa-lightbulb"></i>
-                <span>Skills</span>
-            </a>
-        </li>
-        <li class="nav-item">
-            <a href="#contact" class="nav-link">
-                <i class="fas fa-envelope"></i>
-                <span>Contact</span>
-            </a>
-        </li>
-    </ul>
-    <div class="indicator"></div>
-</nav>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <h1 class="sitename">Vishal.dev</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <div class="header-social-links">
+        <a href="https://github.com/vishaltechie21" class="github" target="_blank"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/vishal-kumar-54b2221ab/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
+        <a href="mailto:developervishal@gmail.com" class="email"><i class="bi bi-envelope"></i></a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
 
     <!-- Hero Section -->
-    <header id="hero" class="hero">
-        <div class="container">
-            <h1>Hi 👋, I'm <span>Vishal Kumar</span></h1>
-            <p>A passionate and skilled Full Stack Developer from India.</p>
-            <a href="#about" class="btn">Learn More About Me</a>
-            <!-- Hire Me Button -->
-            <a href="Resume.pdf" class="btn hire-me-btn" target="_blank">Hire Me</a>
+    <section id="hero" class="hero section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center content">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <h2>Crafting Digital Experiences with Passion</h2>
+            <p class="lead">Transforming ideas into elegant solutions through creative design and innovative development</p>
+            <div class="cta-buttons" data-aos="fade-up" data-aos-delay="300">
+              <a href="#portfolio" class="btn btn-primary">View My Work</a>
+              <a href="Resume.pdf" class="btn btn-outline" target="_blank">Download Resume</a>
+            </div>
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+              <div class="stat-item">
+                <span class="stat-number">150+</span>
+                <span class="stat-label">DSA Problems Solved</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">10+</span>
+                <span class="stat-label">Projects Completed</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">2+</span>
+                <span class="stat-label">Years Experience</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-image">
+              <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="Vishal Kumar - Full Stack Developer" class="img-fluid" data-aos="zoom-out" data-aos-delay="300">
+              <div class="shape-1"></div>
+              <div class="shape-2"></div>
+            </div>
+          </div>
         </div>
-        <img class="hero-img" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="Coding">
-    </header>
 
-    <!-- About Me -->
-    <section id="about" class="about">
-        <h2>About Me</h2>
-        <p>
-            Hello! I'm Vishal Kumar, a Full-Stack Developer with a strong foundation in both frontend and backend development. 
-            I am proficient in <strong>Data Structures and Algorithms (DSA)</strong> in <strong>Java</strong> and have experience in solving over 150+ problems across platforms like LeetCode, HackerRank, and GeeksforGeeks. 
-            My frontend skills include <strong>React.js</strong>, <strong>JavaScript</strong>, and responsive web design, while my backend expertise lies in <strong>Node.js</strong>, <strong>Express.js</strong>, and <strong>Java</strong>.
-            Currently, I am pursuing my B.Tech in Computer Science from AKTU, where I have worked on various full-stack projects that combine functionality with clean UI/UX designs.
-        </p>
-    </section>
-    
+      </div>
 
-    <!-- Experience -->
-  <section id="experience" class="experience">
-    <h2>Experience</h2>
-    <div class="experience-card">
-        <h3>Frontend Developer Intern</h3>
-        <p><strong>TechBrain (Remote)</strong> - Jan to May 2024</p>
-        <ul>
-            <li>Developed and maintained responsive websites using <strong>React.js</strong>.</li>
-            <li>Collaborated with the design team to translate wireframes and mockups into fully functional user interfaces.</li>
-            <li>Worked with <strong>JavaScript</strong> and <strong>CSS</strong> to enhance front-end functionality and improve website performance.</li>
-            <li>Participated in code reviews and provided constructive feedback to fellow developers.</li>
-            <li>Tested and debugged front-end code to ensure smooth performance and cross-browser compatibility.</li>
-            <li>Assisted in optimizing the website's performance and SEO using best practices.</li>
-            <li>Integrated APIs to fetch data and displayed it dynamically on the website.</li>
-        </ul>
-    </div>
+    </section><!-- /Hero Section -->
 
-    <div class="experience-card">
-        <h3>Web Developer Intern</h3>
-        <p><strong>Dewan Tyres Ltd</strong> - Nov 2022 to Jan 2023</p>
-        <ul>
-            <li>Designed and implemented responsive layouts using <strong>HTML</strong>, <strong>CSS</strong>, and <strong>JavaScript</strong>.</li>
-            <li>Collaborated with senior developers to enhance and maintain the company website.</li>
-            <li>Integrated <strong>REST APIs</strong> to connect the front-end to dynamic backend systems.</li>
-            <li>Created reusable components to improve code efficiency and maintainability.</li>
-            <li>Optimized web pages for speed and performance across various browsers and devices.</li>
-            <li>Managed content updates, SEO improvements, and basic site maintenance tasks.</li>
-            <li>Assisted in debugging and resolving website issues, improving user experience.</li>
-        </ul>
-    </div>
-</section>
+    <!-- About Section -->
+    <section id="about" class="about section light-background">
 
-    
-
-    <!-- Projects -->
-    <section id="projects" class="projects">
-        <h2>Projects</h2>
-    
-        <div class="project-card">
-            <h3>Notes Provider</h3>
-            <p>A platform providing study notes for college students.</p>
-            <div class="project-links">
-                <a href="https://vishaltechie21.github.io/B.tech-notes/" class="btn" target="_blank">Demo</a>
-                <a href="https://github.com/vishaltechie21/B.tech-notes" class="btn" target="_blank">Source Code</a>
-            </div>
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About</h2>
+        <div class="title-shape">
+          <svg viewBox="0 0 200 20" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 0,10 C 40,0 60,20 100,10 C 140,0 160,20 200,10" fill="none" stroke="currentColor" stroke-width="2"></path>
+          </svg>
         </div>
-    
-        <div class="project-card">
-            <h3>Chat App</h3>
-            <p>A full-stack real-time chat application for seamless communication.</p>
-            <div class="project-links">
-                <a href="https://chatting-app-blue.vercel.app/" class="btn" target="_blank">Demo</a>
-                <a href="https://github.com/vishaltechie21/jewellery-Website" class="btn" target="_blank">Source Code</a>
-            </div>
-        </div>
-    
-        <div class="project-card">
-            <h3>E-commerce Website</h3>
-            <p>Developed using HTML, CSS, Bootstrap, and JavaScript.</p>
-            <div class="project-links">
-                <a href="https://vishaltechie21.github.io/jewellery-Website/" class="btn" target="_blank">Demo</a>
-                <a href="https://github.com/vishaltechie21/jewellery-Website" class="btn" target="_blank">Source Code</a>
-            </div>
-        </div>
-        <div class="project-card">
-            <h3>Jocks Extension</h3>
-            <p>Developed using HTML, CSS ,JavaScript and manifest.json.</p>
-            <div class="project-links">
-                <a href="https://vishaltechie21.github.io/Jocks-extension/" class="btn" target="_blank">Demo</a>
-                <a href="https://github.com/vishaltechie21/Jocks-extension" class="btn" target="_blank">Source Code</a>
-            </div>
-        </div>
-    </section>
-    
+        <p>Passionate Full Stack Developer with expertise in modern web technologies and problem-solving</p>
+      </div><!-- End Section Title -->
 
-    <!-- Skills -->
-    <section id="skills" class="skills">
-        <h2>Skills</h2>
-        <div class="skills-container">
-            <!-- Frontend Card -->
-            <div class="skill-card">
-                <h3>Frontend</h3>
-                <ul>
-                    <li>HTML5, CSS, JavaScript </li>
-                    <li>Bootstrap</li>
-                    <li>Next.js14</li>
-                    <li>React.js</li>
-                    <li>Tailwind CSS</li>
-                </ul>
-            </div>
-    
-            <!-- Backend Card -->
-            <div class="skill-card">
-                <h3>Backend</h3>
-                <ul>
-                    <li>Node.js</li>
-                    <li>Express.js</li>
-                    <li>Java</li>
-                    <li>Python</li>
-                </ul>
-            </div>
-    
-            <!-- Database Card -->
-            <div class="skill-card">
-                <h3>Database</h3>
-                <ul>
-                    <li>MySQL</li>
-                    <li>MongoDB</li>
-                    <li>NoSQL</li>
-                    <li>Redis</li>
-                </ul>
-            </div>
-    
-            <!-- Tools Card -->
-            <div class="skill-card">
-               <h3>Programming Language</h3>
-                <ul>
-                    <li>C/C++</li>
-                    <li>JAVA</li>
-                    <li>PYTHON</li>
-                    <li>JavaScript</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-    
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-    <!-- Achievements -->
-    <section id="achievements" class="achievements">
+        <div class="row align-items-center">
+          <div class="col-lg-6 position-relative" data-aos="fade-right" data-aos-delay="200">
+            <div class="about-image">
+              <img src="assets/img/person/person-m-7.jpg" alt="Vishal Kumar" class="img-fluid rounded-4">
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="about-content">
+              <span class="subtitle">About Me</span>
+
+              <h2>Full Stack Developer &amp; Problem Solver</h2>
+
+              <p class="lead mb-4">Hello! I'm Vishal Kumar, a Full-Stack Developer with a strong foundation in both frontend and backend development. I am proficient in Data Structures and Algorithms (DSA) in Java and have experience in solving over 150+ problems across platforms like LeetCode, HackerRank, and GeeksforGeeks.</p>
+
+              <p class="mb-4">My frontend skills include React.js, JavaScript, and responsive web design, while my backend expertise lies in Node.js, Express.js, and Java. Currently, I am pursuing my B.Tech in Computer Science from AKTU, where I have worked on various full-stack projects that combine functionality with clean UI/UX designs.</p>
+
+              <div class="personal-info">
+                <div class="row g-4">
+                  <div class="col-6">
+                    <div class="info-item">
+                      <span class="label">Name</span>
+                      <span class="value">Vishal Kumar</span>
+                    </div>
+                  </div>
+
+                  <div class="col-6">
+                    <div class="info-item">
+                      <span class="label">Phone</span>
+                      <span class="value">+91 7060610521</span>
+                    </div>
+                  </div>
+
+                  <div class="col-6">
+                    <div class="info-item">
+                      <span class="label">Email</span>
+                      <span class="value">developervishal@gmail.com</span>
+                    </div>
+                  </div>
+
+                  <div class="col-6">
+                    <div class="info-item">
+                      <span class="label">Location</span>
+                      <span class="value">India</span>
+                    </div>
+                  </div>
+
+                  <div class="col-6">
+                    <div class="info-item">
+                      <span class="label">Education</span>
+                      <span class="value">B.Tech CSE (AKTU)</span>
+                    </div>
+                  </div>
+
+                  <div class="col-6">
+                    <div class="info-item">
+                      <span class="label">Status</span>
+                      <span class="value">Available for Hire</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4 skills-animation">
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-box">
+              <h3>React.js</h3>
+              <p>Building dynamic and interactive user interfaces with modern React patterns.</p>
+              <span class="text-end d-block">90%</span>
+              <div class="progress">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-box">
+              <h3>Node.js</h3>
+              <p>Creating scalable backend services and RESTful APIs with Express.js.</p>
+              <span class="text-end d-block">85%</span>
+              <div class="progress">
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="skill-box">
+              <h3>Java & DSA</h3>
+              <p>Strong problem-solving skills with 150+ solved problems on various platforms.</p>
+              <span class="text-end d-block">88%</span>
+              <div class="progress">
+                <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+            <div class="skill-box">
+              <h3>JavaScript</h3>
+              <p>Expert in modern JavaScript, ES6+, and building responsive web applications.</p>
+              <span class="text-end d-block">92%</span>
+              <div class="progress">
+                <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Skills Section -->
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Resume</h2>
+        <div class="title-shape">
+          <svg viewBox="0 0 200 20" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 0,10 C 40,0 60,20 100,10 C 140,0 160,20 200,10" fill="none" stroke="currentColor" stroke-width="2"></path>
+          </svg>
+        </div>
+        <p>My professional journey and educational background</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-12">
+            <div class="resume-wrapper">
+              <div class="resume-block" data-aos="fade-up">
+                <h2>Work Experience</h2>
+                <p class="lead">Building real-world applications and gaining valuable industry experience</p>
+
+                <div class="timeline">
+                  <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-left">
+                      <h4 class="company">TechBrain</h4>
+                      <span class="period">Jan 2024 - May 2024</span>
+                    </div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-right">
+                      <h3 class="position">Frontend Developer Intern (Remote)</h3>
+                      <p class="description">Developed and maintained responsive websites using React.js. Collaborated with the design team to translate wireframes and mockups into fully functional user interfaces.</p>
+                      <ul>
+                        <li>Worked with JavaScript and CSS to enhance front-end functionality and improve website performance</li>
+                        <li>Participated in code reviews and provided constructive feedback to fellow developers</li>
+                        <li>Tested and debugged front-end code to ensure smooth performance and cross-browser compatibility</li>
+                        <li>Assisted in optimizing the website's performance and SEO using best practices</li>
+                        <li>Integrated APIs to fetch data and displayed it dynamically on the website</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-left">
+                      <h4 class="company">Dewan Tyres Ltd</h4>
+                      <span class="period">Nov 2022 - Jan 2023</span>
+                    </div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-right">
+                      <h3 class="position">Web Developer Intern</h3>
+                      <p class="description">
+                        Designed and implemented responsive layouts using HTML, CSS, and JavaScript. Collaborated with senior developers to enhance and maintain the company website.
+                      </p>
+                      <ul>
+                        <li>Integrated REST APIs to connect the front-end to dynamic backend systems</li>
+                        <li>Created reusable components to improve code efficiency and maintainability</li>
+                        <li>Optimized web pages for speed and performance across various browsers and devices</li>
+                        <li>Managed content updates, SEO improvements, and basic site maintenance tasks</li>
+                        <li>Assisted in debugging and resolving website issues, improving user experience</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="resume-block" data-aos="fade-up" data-aos-delay="100">
+                <h2>My Education</h2>
+                <p class="lead">Academic achievements and continuous learning</p>
+
+                <div class="timeline">
+                  <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-left">
+                      <h4 class="company">AKTU</h4>
+                      <span class="period">2020 - Present</span>
+                    </div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-right">
+                      <h3 class="position">Bachelor of Technology in Computer Science</h3>
+                      <p class="description">Pursuing B.Tech in Computer Science with focus on software development, algorithms, and web technologies. Received FW Seat for exceptional academic performance.</p>
+                    </div>
+                  </div>
+
+                  <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-left">
+                      <h4 class="company">Google</h4>
+                      <span class="period">2023</span>
+                    </div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-right">
+                      <h3 class="position">Data Structures & Algorithms Course</h3>
+                      <p class="description">Completed Google's comprehensive DSA course, gaining expertise in algorithms, data structures, and problem-solving techniques.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Resume Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Portfolio</h2>
+        <div class="title-shape">
+          <svg viewBox="0 0 200 20" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 0,10 C 40,0 60,20 100,10 C 140,0 160,20 200,10" fill="none" stroke="currentColor" stroke-width="2"></path>
+          </svg>
+        </div>
+        <p>Showcasing my best work and creative projects</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <div class="portfolio-filters-container" data-aos="fade-up" data-aos-delay="200">
+            <ul class="portfolio-filters isotope-filters">
+              <li data-filter="*" class="filter-active">All Projects</li>
+              <li data-filter=".filter-web">Web Development</li>
+              <li data-filter=".filter-fullstack">Full Stack</li>
+              <li data-filter=".filter-extension">Extensions</li>
+            </ul>
+          </div>
+
+          <div class="row g-4 isotope-container" data-aos="fade-up" data-aos-delay="300">
+
+            <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-fullstack">
+              <div class="portfolio-card">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/portfolio-1.webp" class="img-fluid" alt="Chat App" loading="lazy">
+                  <div class="portfolio-overlay">
+                    <div class="portfolio-actions">
+                      <a href="assets/img/portfolio/portfolio-1.webp" class="glightbox preview-link" data-gallery="portfolio-gallery-fullstack"><i class="bi bi-eye"></i></a>
+                      <a href="portfolio-details.html" class="details-link"><i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="portfolio-content">
+                  <span class="category">Full Stack</span>
+                  <h3>Chat App</h3>
+                  <p>A full-stack real-time chat application for seamless communication built with React.js and Node.js.</p>
+                  <div class="portfolio-links mt-3">
+                    <a href="https://chatting-app-blue.vercel.app/" target="_blank" class="btn btn-sm btn-outline-primary">Live Demo</a>
+                    <a href="https://github.com/vishaltechie21/jewellery-Website" target="_blank" class="btn btn-sm btn-outline-primary">Source Code</a>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-web">
+              <div class="portfolio-card">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/portfolio-2.webp" class="img-fluid" alt="Notes Provider" loading="lazy">
+                  <div class="portfolio-overlay">
+                    <div class="portfolio-actions">
+                      <a href="assets/img/portfolio/portfolio-2.webp" class="glightbox preview-link" data-gallery="portfolio-gallery-web"><i class="bi bi-eye"></i></a>
+                      <a href="portfolio-details.html" class="details-link"><i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="portfolio-content">
+                  <span class="category">Web Development</span>
+                  <h3>Notes Provider</h3>
+                  <p>A platform providing study notes for college students with organized content and easy navigation.</p>
+                  <div class="portfolio-links mt-3">
+                    <a href="https://vishaltechie21.github.io/B.tech-notes/" target="_blank" class="btn btn-sm btn-outline-primary">Live Demo</a>
+                    <a href="https://github.com/vishaltechie21/B.tech-notes" target="_blank" class="btn btn-sm btn-outline-primary">Source Code</a>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-web">
+              <div class="portfolio-card">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/portfolio-4.webp" class="img-fluid" alt="E-commerce Website" loading="lazy">
+                  <div class="portfolio-overlay">
+                    <div class="portfolio-actions">
+                      <a href="assets/img/portfolio/portfolio-4.webp" class="glightbox preview-link" data-gallery="portfolio-gallery-web"><i class="bi bi-eye"></i></a>
+                      <a href="portfolio-details.html" class="details-link"><i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="portfolio-content">
+                  <span class="category">Web Development</span>
+                  <h3>E-commerce Website</h3>
+                  <p>Developed using HTML, CSS, Bootstrap, and JavaScript with modern UI/UX design.</p>
+                  <div class="portfolio-links mt-3">
+                    <a href="https://vishaltechie21.github.io/jewellery-Website/" target="_blank" class="btn btn-sm btn-outline-primary">Live Demo</a>
+                    <a href="https://github.com/vishaltechie21/jewellery-Website" target="_blank" class="btn btn-sm btn-outline-primary">Source Code</a>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-extension">
+              <div class="portfolio-card">
+                <div class="portfolio-image">
+                  <img src="assets/img/portfolio/portfolio-7.webp" class="img-fluid" alt="Jocks Extension" loading="lazy">
+                  <div class="portfolio-overlay">
+                    <div class="portfolio-actions">
+                      <a href="assets/img/portfolio/portfolio-7.webp" class="glightbox preview-link" data-gallery="portfolio-gallery-extension"><i class="bi bi-eye"></i></a>
+                      <a href="portfolio-details.html" class="details-link"><i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="portfolio-content">
+                  <span class="category">Browser Extension</span>
+                  <h3>Jocks Extension</h3>
+                  <p>Developed using HTML, CSS, JavaScript and manifest.json for Chrome browser.</p>
+                  <div class="portfolio-links mt-3">
+                    <a href="https://vishaltechie21.github.io/Jocks-extension/" target="_blank" class="btn btn-sm btn-outline-primary">Live Demo</a>
+                    <a href="https://github.com/vishaltechie21/Jocks-extension" target="_blank" class="btn btn-sm btn-outline-primary">Source Code</a>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+          </div><!-- End Portfolio Container -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
         <h2>Achievements</h2>
-        <div class="achievements-container">
-            <div class="achievement-card">
-                <p><strong>Solved 150+ DSA questions</strong> on LeetCode, HackerRank, and GFG.</p>
-            </div>
-            <div class="achievement-card">
-                <p><strong>Completed Google's DSA course</strong> and gained expertise in algorithms and problem-solving.</p>
-            </div>
-            <div class="achievement-card">
-                <p><strong>Received FW Seat</strong> in AKTU for exceptional academic performance.</p>
-            </div>
+        <div class="title-shape">
+          <svg viewBox="0 0 200 20" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 0,10 C 40,0 60,20 100,10 C 140,0 160,20 200,10" fill="none" stroke="currentColor" stroke-width="2"></path>
+          </svg>
         </div>
-    </section>
-    
+        <p>Milestones and accomplishments in my journey</p>
+      </div><!-- End Section Title -->
 
-    <!-- Contact -->
-    <section id="contact" class="contact">
-        <h2>Contact Me</h2>
-        <p>Email: <a href="mailto:developervishal@gmail.com">developervishal@gmail.com</a></p>
-        <p>Phone: (+91) 7060610521</p>
-        <div class="social-links">
-            <a href="https://github.com/vishaltechie21">GitHub</a>
-            <a href="https://www.linkedin.com/in/vishal-kumar-54b2221ab/">LinkedIn</a>
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="testimonials-slider swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "slidesPerView": 1,
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "navigation": {
+                "nextEl": ".swiper-button-next",
+                "prevEl": ".swiper-button-prev"
+              }
+            }
+          </script>
+
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="row">
+                  <div class="col-lg-8">
+                    <h2>Solved 150+ DSA Problems</h2>
+                    <p>
+                      Successfully solved over 150+ Data Structures and Algorithms problems across multiple platforms including LeetCode, HackerRank, and GeeksforGeeks. This demonstrates strong problem-solving skills and deep understanding of algorithms.
+                    </p>
+                    <p>
+                      Regular practice on these platforms has enhanced my analytical thinking and coding efficiency, making me proficient in tackling complex programming challenges.
+                    </p>
+                    <div class="profile d-flex align-items-center">
+                      <i class="bi bi-trophy-fill" style="font-size: 3rem; color: #ffc107;"></i>
+                      <div class="profile-info ms-3">
+                        <h3>DSA Mastery</h3>
+                        <span>Achievement</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 d-none d-lg-block">
+                    <div class="featured-img-wrapper">
+                      <i class="bi bi-code-slash" style="font-size: 10rem; color: #0d6efd; opacity: 0.2;"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Testimonial Item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="row">
+                  <div class="col-lg-8">
+                    <h2>Completed Google's DSA Course</h2>
+                    <p>
+                      Completed Google's comprehensive Data Structures and Algorithms course, gaining expertise in algorithms and problem-solving techniques. This course provided deep insights into efficient algorithm design and optimization.
+                    </p>
+                    <p>
+                      The knowledge gained from this course has been instrumental in solving complex problems and building efficient solutions in my projects.
+                    </p>
+                    <div class="profile d-flex align-items-center">
+                      <i class="bi bi-award-fill" style="font-size: 3rem; color: #0d6efd;"></i>
+                      <div class="profile-info ms-3">
+                        <h3>Google Certification</h3>
+                        <span>Professional Development</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 d-none d-lg-block">
+                    <div class="featured-img-wrapper">
+                      <i class="bi bi-google" style="font-size: 10rem; color: #0d6efd; opacity: 0.2;"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Testimonial Item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="row">
+                  <div class="col-lg-8">
+                    <h2>Received FW Seat in AKTU</h2>
+                    <p>
+                      Received Free Ward (FW) Seat in AKTU for exceptional academic performance. This recognition reflects dedication to academic excellence and consistent high performance throughout my engineering journey.
+                    </p>
+                    <p>
+                      This achievement has motivated me to maintain high standards in both academics and practical application of knowledge in real-world projects.
+                    </p>
+                    <div class="profile d-flex align-items-center">
+                      <i class="bi bi-mortarboard-fill" style="font-size: 3rem; color: #28a745;"></i>
+                      <div class="profile-info ms-3">
+                        <h3>Academic Excellence</h3>
+                        <span>AKTU Recognition</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 d-none d-lg-block">
+                    <div class="featured-img-wrapper">
+                      <i class="bi bi-book-fill" style="font-size: 10rem; color: #28a745; opacity: 0.2;"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Testimonial Item -->
+
+          </div>
+
+          <div class="swiper-navigation w-100 d-flex align-items-center justify-content-center">
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+
         </div>
-    </section>
 
-    <!-- js  -->
-   <script>
-    const navItems = document.querySelectorAll('.nav-item');
-    const indicator = document.querySelector('.indicator');
-    const sections = document.querySelectorAll('section'); // Sections corresponding to nav links
+      </div>
 
-    // Function to update the indicator position
-    function updateIndicator(activeItem) {
-        indicator.style.left = `${activeItem.offsetLeft}px`;
-        indicator.style.width = `${activeItem.offsetWidth}px`;
-    }
+    </section><!-- /Testimonials Section -->
 
-    // Add click listener for navigation items
-    navItems.forEach((item, index) => {
-        item.style.setProperty('--position', index);
-        item.addEventListener('click', () => {
-            document.querySelector('.nav-item.active').classList.remove('active');
-            item.classList.add('active');
-            updateIndicator(item);
-        });
-    });
+    <!-- Services Section -->
+    <section id="services" class="services section">
 
-    // Update the active nav item and indicator on scroll
-    const observer = new IntersectionObserver(
-        (entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    const sectionId = entry.target.id;
-                    const activeNavItem = document.querySelector(
-                        `.nav-item a[href="#${sectionId}"]`
-                    ).parentElement;
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Services</h2>
+        <div class="title-shape">
+          <svg viewBox="0 0 200 20" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 0,10 C 40,0 60,20 100,10 C 140,0 160,20 200,10" fill="none" stroke="currentColor" stroke-width="2"></path>
+          </svg>
+        </div>
+        <p>What I can do for you</p>
+      </div><!-- End Section Title -->
 
-                    document.querySelector('.nav-item.active').classList.remove('active');
-                    activeNavItem.classList.add('active');
-                    updateIndicator(activeNavItem);
-                }
-            });
-        },
-        { threshold: 0.6 } // Adjust threshold for when a section is considered in view
-    );
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-    // Observe all sections
-    sections.forEach((section) => observer.observe(section));
+        <div class="row align-items-center">
+          <div class="col-lg-4 mb-5 mb-lg-0">
+            <h2 class="fw-bold mb-4 servies-title">Full Stack Development Services</h2>
+            <p class="mb-4">From frontend design to backend architecture, I provide comprehensive web development solutions tailored to your needs.</p>
+            <a href="#contact" class="btn btn-outline-primary">Get in Touch</a>
+          </div>
+          <div class="col-lg-8">
+            <div class="row g-4">
 
-    // Set initial indicator position on page load
-    window.addEventListener('load', () => {
-        const activeItem = document.querySelector('.nav-item.active');
-        updateIndicator(activeItem);
-    });
-</script>
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-item">
+                  <i class="bi bi-code-slash icon"></i>
+                  <h3><a href="service-details.html">Frontend Development</a></h3>
+                  <p>Building responsive and interactive user interfaces using React.js, Next.js, HTML5, CSS3, and modern JavaScript frameworks.</p>
+                </div>
+              </div><!-- End Service Item -->
 
-    
-    
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-item">
+                  <i class="bi bi-server icon"></i>
+                  <h3><a href="service-details.html">Backend Development</a></h3>
+                  <p>Creating scalable server-side applications with Node.js, Express.js, RESTful APIs, and database integration.</p>
+                </div>
+              </div><!-- End Service Item -->
+
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+                <div class="service-item">
+                  <i class="bi bi-database icon"></i>
+                  <h3><a href="service-details.html">Database Design</a></h3>
+                  <p>Designing and implementing efficient database solutions using MySQL, MongoDB, and Redis for optimal performance.</p>
+                </div>
+              </div><!-- End Service Item -->
+
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="500">
+                <div class="service-item">
+                  <i class="bi bi-puzzle icon"></i>
+                  <h3><a href="service-details.html">Problem Solving & DSA</a></h3>
+                  <p>Expert in Data Structures and Algorithms with proven track record of solving complex programming challenges.</p>
+                </div>
+              </div><!-- End Service Item -->
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+    <!-- Faq Section -->
+    <section id="faq" class="faq section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Frequently Asked Questions</h2>
+        <div class="title-shape">
+          <svg viewBox="0 0 200 20" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 0,10 C 40,0 60,20 100,10 C 140,0 160,20 200,10" fill="none" stroke="currentColor" stroke-width="2"></path>
+          </svg>
+        </div>
+        <p>Common questions about my services and expertise</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row justify-content-center">
+
+          <div class="col-lg-10" data-aos="fade-up" data-aos-delay="100">
+
+            <div class="faq-container">
+
+              <div class="faq-item faq-active">
+                <h3>What technologies do you specialize in?</h3>
+                <div class="faq-content">
+                  <p>I specialize in Full Stack Development with expertise in React.js, Node.js, Express.js, JavaScript, Java, and various databases like MySQL, MongoDB, and Redis. I also have strong problem-solving skills in Data Structures and Algorithms.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Do you work on freelance projects?</h3>
+                <div class="faq-content">
+                  <p>Yes, I'm available for freelance projects. I can help with frontend development, backend development, full-stack applications, and problem-solving tasks. Feel free to reach out to discuss your project requirements.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>What is your experience with DSA and problem-solving?</h3>
+                <div class="faq-content">
+                  <p>I have solved over 150+ Data Structures and Algorithms problems across platforms like LeetCode, HackerRank, and GeeksforGeeks. I've also completed Google's DSA course, which has strengthened my problem-solving abilities significantly.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Can you help with both frontend and backend development?</h3>
+                <div class="faq-content">
+                  <p>Absolutely! I'm a Full Stack Developer with experience in both frontend (React.js, Next.js, HTML, CSS, JavaScript) and backend (Node.js, Express.js, Java) technologies. I can handle complete web application development from start to finish.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>What kind of projects have you worked on?</h3>
+                <div class="faq-content">
+                  <p>I've worked on various projects including real-time chat applications, e-commerce websites, study notes platforms, browser extensions, and responsive web applications. You can check out my portfolio section to see detailed project information.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>How can I contact you for a project?</h3>
+                <div class="faq-content">
+                  <p>You can reach me via email at developervishal@gmail.com or call me at +91 7060610521. You can also connect with me on LinkedIn or GitHub. I'm always open to discussing new opportunities and projects.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div><!-- End Faq Column-->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Faq Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section light-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-5">
+          <div class="col-lg-6">
+            <div class="content" data-aos="fade-up" data-aos-delay="200">
+              <div class="section-category mb-3">Contact</div>
+              <h2 class="display-5 mb-4">Let's Work Together</h2>
+              <p class="lead mb-4">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions. Feel free to reach out!</p>
+
+              <div class="contact-info mt-5">
+                <div class="info-item d-flex mb-3">
+                  <i class="bi bi-envelope-at me-3"></i>
+                  <span>developervishal@gmail.com</span>
+                </div>
+
+                <div class="info-item d-flex mb-3">
+                  <i class="bi bi-telephone me-3"></i>
+                  <span>+91 7060610521</span>
+                </div>
+
+                <div class="info-item d-flex mb-4">
+                  <i class="bi bi-geo-alt me-3"></i>
+                  <span>India</span>
+                </div>
+
+                <div class="social-links d-flex gap-3 mt-4">
+                  <a href="https://github.com/vishaltechie21" target="_blank" class="btn btn-outline-primary">
+                    <i class="bi bi-github me-2"></i>GitHub
+                  </a>
+                  <a href="https://www.linkedin.com/in/vishal-kumar-54b2221ab/" target="_blank" class="btn btn-outline-primary">
+                    <i class="bi bi-linkedin me-2"></i>LinkedIn
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="contact-form card" data-aos="fade-up" data-aos-delay="300">
+              <div class="card-body p-4 p-lg-5">
+
+                <form id="contact-form" class="php-email-form js-email-form">
+                  <div class="row gy-4">
+
+                    <div class="col-12">
+                      <input type="text" id="name" name="name" class="form-control" placeholder="Your Name" required="">
+                    </div>
+
+                    <div class="col-12 ">
+                      <input type="email" class="form-control" id="email" name="email" placeholder="Your Email" required="">
+                    </div>
+
+                    <div class="col-12">
+                      <input type="text" class="form-control" id="subject" name="subject" placeholder="Subject" required="">
+                    </div>
+
+                    <div class="col-12">
+                      <textarea class="form-control" id="message" name="message" rows="6" placeholder="Message" required=""></textarea>
+                    </div>
+
+                    <div class="col-12 text-center">
+                      <div class="loading">Loading</div>
+                      <div class="error-message"></div>
+                      <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                      <button type="submit" class="btn btn-submit w-100">Send Message</button>
+                    </div>
+
+                  </div>
+                </form>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Vishal.dev</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://github.com/vishaltechie21" target="_blank"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/vishal-kumar-54b2221ab/" target="_blank"><i class="bi bi-linkedin"></i></a>
+        <a href="mailto:developervishal@gmail.com"><i class="bi bi-envelope"></i></a>
+      </div>
+      <div class="credits">
+        Designed with ❤️ by Vishal Kumar
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- EmailJS -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <!-- EmailJS Configuration and Form Handler -->
+  <script>
+    (function() {
+      // Initialize EmailJS with your public key (API)
+      emailjs.init('mHX481ufAbghqbzBH');
+
+      const form = document.getElementById('contact-form');
+      const loading = form.querySelector('.loading');
+      const errorMessage = form.querySelector('.error-message');
+      const sentMessage = form.querySelector('.sent-message');
+
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        // Hide previous messages
+        loading.style.display = 'block';
+        errorMessage.style.display = 'none';
+        sentMessage.style.display = 'none';
+
+        // Get form values
+        const templateParams = {
+          to_email: 'developervishal8@gmail.com',
+          to_name: 'Vishal Kumar',
+          from_name: document.getElementById('name').value,
+          from_email: document.getElementById('email').value,
+          subject: document.getElementById('subject').value,
+          message: document.getElementById('message').value,
+          reply_to: document.getElementById('email').value
+        };
+
+        // Send email using EmailJS
+        // Service ID: service_3axr4ig
+        // Template ID: template_6nsvhcq
+        // IMPORTANT: In your EmailJS template, make sure the "To Email" field is set to: {{to_email}}
+        emailjs.send('service_3axr4ig', 'template_6nsvhcq', templateParams)
+          .then(function(response) {
+            loading.style.display = 'none';
+            sentMessage.style.display = 'block';
+            form.reset();
+            
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+              sentMessage.style.display = 'none';
+            }, 5000);
+          }, function(error) {
+            loading.style.display = 'none';
+            errorMessage.innerHTML = 'Sorry, there was an error sending your message. Please try again or contact me directly at developervishal8@gmail.com';
+            errorMessage.style.display = 'block';
+            console.error('EmailJS Error:', error);
+            
+            // Hide error message after 5 seconds
+            setTimeout(() => {
+              errorMessage.style.display = 'none';
+            }, 5000);
+          });
+      });
+    })();
+  </script>
+
 </body>
+
 </html>
